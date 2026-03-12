@@ -14,6 +14,6 @@ After downloading the file, open the installer and follow the on-screen instruct
 Once the installation is complete, launch the <a href="https://github.com/epsonprintersdrivers/epson-connect-setup-windows-10/">epson connect printer setup utility</a>. The program will automatically detect your printer connected to the network.
 
 <h2>Step 5: Register Your Printer</h2>
-Follow the instructions to register your printer with Epson Connect services. During the epson connect printer setup, you may need to create an Epson account or sign in to an existing account.
+Follow the instructions to register your printer with <a href="https://github.com/epsonprintersdrivers/epson-connect-setup-windows-10/">epson connect services</a>. During the epson connect printer setup, you may need to create an Epson account or sign in to an existing account.
 
 After completing these steps, your Epson printer will be ready for wireless, mobile, and cloud printing.
